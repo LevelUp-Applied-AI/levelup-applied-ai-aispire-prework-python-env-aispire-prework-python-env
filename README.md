@@ -27,3 +27,9 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+I would choose a **Jupyter notebook** when I want to explore data interactively, see results (like tables and numbers) immediately after each step, add explanations in Markdown, or share my thinking process with others (like in tutorials or reports). Notebooks are great for experimenting and quick analysis.
+
+I would choose a **Python script** when I need reliable, repeatable code that I can run automatically (e.g. every day), put into version control more cleanly, test easily, or later turn into part of a bigger program/pipeline. Scripts are better for production-like or scheduled tasks.
