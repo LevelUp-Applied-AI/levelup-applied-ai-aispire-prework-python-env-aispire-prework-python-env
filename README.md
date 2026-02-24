@@ -1,12 +1,18 @@
+# About
+
+Added the needed files for day 4 and tested them, you can find them in /data, /notebooks, and /src.
+
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/rZxQuJoV)
+
 # AI.SPIRE Pre-Work — Python Toolchain
 
 This repository is your workspace for Pre-Work Days 3–5.
 
-| Day | PR | Topic |
-|-----|-----|-------|
-| 3 | PR-2 | Python venv Bootstrap + Sanity Script |
-| 4 | PR-3 | Notebook vs Script: Same Output Two Ways |
-| 5 | PR-4 | Compute & Debug Evidence Pack |
+| Day | PR   | Topic                                    |
+| --- | ---- | ---------------------------------------- |
+| 3   | PR-2 | Python venv Bootstrap + Sanity Script    |
+| 4   | PR-3 | Notebook vs Script: Same Output Two Ways |
+| 5   | PR-4 | Compute & Debug Evidence Pack            |
 
 ## Setup
 
