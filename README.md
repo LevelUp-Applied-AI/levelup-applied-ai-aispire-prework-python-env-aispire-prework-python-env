@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/rZxQuJoV)
 # AI.SPIRE Pre-Work — Python Toolchain
 
 This repository is your workspace for Pre-Work Days 3–5.
@@ -26,3 +27,10 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+- **Notebook:** Use a Jupyter notebook for interactive exploration, visualization, and step-by-step analysis where you want inline output, charts, and narrative alongside code.
+- **Script:** Use a script when you need repeatable, automatable, and version-controlled runs (e.g., CI, scheduled jobs, or production pipelines).
+
+These two formats show the same analysis in different workflows: notebooks for exploration and communication, scripts for automation and reproducibility.
