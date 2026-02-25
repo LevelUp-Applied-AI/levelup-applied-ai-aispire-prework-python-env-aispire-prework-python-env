@@ -44,3 +44,5 @@ for pkg in PACKAGES:
         print(f"  {pkg}: {v}")
     except PackageNotFoundError:
         print(f"  {pkg}: NOT FOUND")
+
+"""test"""
