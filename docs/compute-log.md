@@ -1,3 +1,7 @@
+
+
+
+## Compute Log — PR 4
 ==================================================
 
 SYSTEM INFORMATION
@@ -53,4 +57,6 @@ SUMMARY
 &nbsp; string benchmark: 0.0101s
 
 
+## RAM
 
+Total RAM: 8 GB
