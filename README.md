@@ -27,3 +27,9 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+
+## When to use each
+
+## I use Jupyter when I add an explanation to my program as a comment, or anything else related to the production software.
+## I use the script when I build an application or upload it to a version control system like Git, as it is much clearer.
