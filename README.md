@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/rZxQuJoV)
 # AI.SPIRE Pre-Work — Python Toolchain
 
 This repository is your workspace for Pre-Work Days 3–5.
@@ -26,3 +27,6 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+I use a Jupyter notebook when I want to explore data step by step, test ideas, and keep results such as tables visible directly under the code, which makes it easier to analyze and experiment interactively. I use a script when I want to run the entire process quickly from the terminal in a reproducible and production-style way without interacting with individual cells.git checkout -b pr-03-vscode-jupytergit checkout -b pr-03-vscode-jupyter
