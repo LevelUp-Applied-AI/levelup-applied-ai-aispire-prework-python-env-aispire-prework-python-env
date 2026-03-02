@@ -31,3 +31,21 @@ python -m pip install -r requirements-prework.txt
 ## When to use each
 
 I use a **notebook** when I’m exploring data interactively, iterating quickly, and I want code, notes, and outputs shown together. I use a **script** when I need a repeatable top-to-bottom run, cleaner version control diffs, and code that can be reused or tested more easily.
+
+## How to run
+
+1. Activate your virtual environment:
+   - Windows (PowerShell): `.venv\Scripts\Activate.ps1`
+   - Mac/Linux: `source .venv/bin/activate`
+
+2. Install dependencies (from the repo root):
+   - `pip install -r requirements-prework.txt`
+
+3. Run a quick sanity check (from the repo root):
+   - `python scripts/sanity.py`
+
+4. Confirm success:
+   - The sanity script should complete without errors.
+
+(Optional) Run the test suite:
+- `pytest -q`
