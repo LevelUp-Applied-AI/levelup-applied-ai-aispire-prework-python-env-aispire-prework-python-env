@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/rZxQuJoV)
 # AI.SPIRE Pre-Work — Python Toolchain
 
 This repository is your workspace for Pre-Work Days 3–5.
@@ -26,3 +27,17 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+### Notebook (.ipynb)
+Use notebooks when:
+- Exploring data interactively
+- Creating reports with explanations and charts
+- Demonstrating analysis step by step
+
+### Script (.py)
+Use scripts when:
+- Running code in production or automation
+- Writing reusable modules
+- Integrating code into pipelines or testing workflows
